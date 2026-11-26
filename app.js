@@ -1,5 +1,4 @@
 (function(){
-var SB='https://gxpwemtafortpwaxhhsy.supabase.co/rest/v1/games?select=*&order=sort_order.asc,name.asc',KEY='sb_publishable_tYddfYjXG7XQ22rj0-sO3g_pLlq60pP';
 var $=function(i){return document.getElementById(i)};
 var games=[],cat='الكل',q='',sel=[];
 var NUMS=[{label:'يوسف',n:'201555371568'},{label:'ميدو',n:'201026797229'}];
@@ -54,7 +53,5 @@ $('cList').addEventListener('click',function(e){var b=e.target.closest('[data-r]
 $('clear').onclick=function(){sel=[];save();render();closeAll()};
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
 $('yr').textContent=new Date().getFullYear();
-Promise.resolve().then(function(){if(window.GAMES)set(window.GAMES)}).then(function(){
-  return fetch(SB,{headers:{apikey:KEY,Authorization:'Bearer '+KEY}}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(d&&d.length)set(d)});
-}).catch(function(){});
+if(window.GAMES)set(window.GAMES);
 })();
