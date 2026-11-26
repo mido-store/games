@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yousef Store | PlayStation Games</title>
+<meta name="description" content="مكتبة ألعاب PS4 من Yousef Store. اختار لعبة أو أكتر واطلبهم مرة واحدة على WhatsApp.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;900&family=Archivo:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta name="monetag" content="8c5b75f78f6ff77e727cd02b276b48ae">
+<script>(function(s){s.dataset.zone='11969602',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T2CD2TLK2G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-T2CD2TLK2G');</script>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#top"><b>YOUSEF</b><i>STORE</i></a>
+  <a class="wa-top" href="https://wa.me/201555371568" target="_blank" rel="noopener">WhatsApp</a>
+</header>
+<main id="top">
+<section class="hero">
+  <p class="tag">PLAYSTATION 4 &mdash; <span id="statCount">200+</span> GAMES</p>
+  <h1>اختار ألعابك.<br><em>اطلبها كلها مرة واحدة.</em></h1>
+  <p class="lead">دوس على أي لعبة تضيفها لطلبك. لما تخلص، رسالة واحدة على WhatsApp بكل الألعاب.</p>
+  <a class="cta" href="#games">ابدأ الاختيار &darr;</a>
+</section>
+<section class="cat" id="games">
+  <div class="bar"><div class="chips" id="chips"></div><span id="count"></span></div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>مفيش لعبة بالاسم ده. جرّب اسم تاني.</p>
+</section>
+<section class="foot-cta">
+  <h2>محتاج حاجة تانية؟</h2>
+  <p>بيع وشراء وصيانة PlayStation</p>
+  <a class="cta" href="https://wa.me/201555371568" target="_blank" rel="noopener">كلّمنا على WhatsApp</a>
+  <a class="tel" href="tel:+201555371568" dir="ltr">01555371568</a>
+</section>
+</main>
+<footer class="foot"><span>&copy; <span id="yr"></span> Yousef Store</span><span dir="ltr">PlayStation is a trademark of Sony Interactive Entertainment. Not affiliated.</span></footer>
+
+<button class="fab" id="fab" aria-label="بحث"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>ابحث عن لعبة</span></button>
+
+<div class="cart-bar" id="cartBar" hidden>
+  <button id="openCart"><span class="n" id="cn">0</span><span>لعبة في طلبك</span><b>اطلب &larr;</b></button>
+</div>
+
+<div class="ov" id="searchOv" hidden>
+  <div class="s-box">
+    <div class="s-in"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="ابحث عن لعبة" autocomplete="off" aria-label="ابحث"><button id="sClose" aria-label="إغلاق">&times;</button></div>
+    <div class="s-res" id="sRes"></div>
+  </div>
+</div>
+
+<div class="ov" id="cartOv" hidden>
+  <div class="sheet">
+    <div class="sh-h"><h3>طلبك</h3><button id="cClose" aria-label="إغلاق">&times;</button></div>
+    <ul id="cList"></ul>
+    <p class="muted">اختار تبعت الطلب لمين:</p>
+    <div class="sbtns" id="cBtns"></div>
+    <button class="clear" id="clear">مسح الكل</button>
+  </div>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script src="games-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
